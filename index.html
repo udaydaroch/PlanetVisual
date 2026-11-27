@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Genesis Forge — Build Your Own Solar System</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <div class="labels" id="labels"></div>
+
+    <header id="top" class="glass">
+      <span class="brand">GENESIS FORGE</span>
+      <span class="year">Year <b id="year">0</b></span>
+      <button id="pause" title="Space">⏸ Pause</button>
+      <span id="speeds"></span>
+      <button id="addPlanet">＋ Planet</button>
+      <button id="ideoBtn">⚑ Ideologies</button>
+      <button id="helpBtn" title="How to play">?</button>
+      <button id="resetBtn" class="danger" title="Start a fresh system">↺ Reset</button>
+    </header>
+
+    <div id="zoomhud"></div>
+    <aside id="panel" class="glass"></aside>
+    <section id="log" class="glass"><h4>Chronicle</h4><div id="logList"></div></section>
+    <div id="hint">Drag to orbit · scroll to zoom · click a planet · <b>F</b> surface view · <b>Space</b> pause</div>
+    <div id="modalbg"><div id="modal" class="glass"></div></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
